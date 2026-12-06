@@ -1,111 +1,71 @@
-# Shafikul Islam
+# Shafikul Islam (Shafik Tanbir)
 
-## Senior Backend & Cloud Infrastructure Engineer
+**Backend, Platform & Cloud Infrastructure Engineer** · Node.js · TypeScript · Go · Rust · PostgreSQL · Kubernetes · HIPAA/PIPEDA  
+Dhaka, Bangladesh (`UTC+6` · Full EU/UK/APAC overlap · Daily US East overlap through `12:00 PM ET` · Deel / Remote.com EOR or Direct B2B)
 
-Backend and Cloud Infrastructure Engineer with 4+ years of production experience building multi-tenant SaaS backends, optimizing PostgreSQL and Redis performance, and operating Kubernetes infrastructure.
+> Started self-taught on a second-hand computer with 2GB of RAM before moving into 4+ years of production backend and cloud engineering. Today I build and operate multi-tenant APIs, PostgreSQL/Redis data layers, and HIPAA/PIPEDA privacy-compliant Kubernetes infrastructure behind live commercial platforms — keeping tenant data strictly isolated, billing/booking flows race-free, and deployments rollback-safe.
 
-Started self-taught on a second-hand computer with 2GB of RAM before moving into production backend and infrastructure engineering across remote international teams. Based in Dhaka, Bangladesh (UTC+6) with daily EU, UK, APAC, and US East morning overlap.
-
-[**Portfolio & Case Studies**](https://shafiktanbir.com) | [**Resume (PDF)**](https://shafiktanbir.com/resume.pdf) | [**LinkedIn**](https://www.linkedin.com/in/shafiktanbir/) | [**Book a 20-Minute Call**](https://shafiktanbir.com/book) | [**Technical Blog**](https://shafiktanbir.com/blog)
-
----
-
-## Core Engineering Focus
-
-- **High-Performance Backend APIs:** REST and real-time WebSocket/GTFS services in **Node.js (TypeScript)**, **Go (Golang)**, **Rust (Axum)**, and **Python** built for predictable P95/P99 latency.
-- **PostgreSQL & Redis Optimization:** Composite B-Tree indexing, query plan diagnostics (`pg_stat_statements`, `EXPLAIN ANALYZE`), N+1 elimination, PgBouncer pooling, Row-Level Security (RLS), and Redis caching / Lua atomic scripts.
-- **Multi-Tenant & Regulated SaaS:** Tenant subdomain isolation, FusionAuth SSO, RBAC, cryptographic SHA-256 note sealing, HL7 v3 workflows, and rollback-safe TOAST JSONB migrations for **HIPAA / PIPEDA** healthcare workloads.
-- **Kubernetes & GitOps Infrastructure:** Multi-node **K3s**, **Ansible**, **ArgoCD**, **Helm**, **Traefik**, **Kyverno**, **NetworkPolicies**, **WireGuard** node mesh, **Trivy** CVE gates, and **Prometheus / Grafana / Alertmanager**.
+[**Portfolio & Live Case Studies**](https://shafiktanbir.com) · [**1-Page Resume (PDF)**](https://shafiktanbir.com/resume.pdf) · [**LinkedIn**](https://www.linkedin.com/in/shafiktanbir/) · [**Book Intro Call**](https://shafiktanbir.com/book) · [**Technical Blog**](https://shafiktanbir.com/blog)
 
 ---
 
-## Production Engineering Experience (4+ Years)
+## Live Commercial Systems & Impact
 
-### Infrastructure & Cloud Team Lead — Cansoft Technologies (Oct 2025 – Present · Canada, Remote)
-**Product:** [`emmai.ca`](https://emmai.ca) (HIPAA / PIPEDA Multi-Tenant Healthcare Clinic OS)
-- **Multi-Tenant Isolation & Compliance:** Implemented PostgreSQL Row-Level Security (RLS) (`set_clinic_context`), dynamic subdomain routing (`*.emmai.ca`), FusionAuth SSO, HttpOnly refresh-token rotation, dynamic RBAC overrides, and cryptographic SHA-256 clinical note sealing (HTTP 403 post-sign immutability).
-- **Zero-Downtime Data Migration:** Engineered streaming Jane App medical record migrations handling PostgreSQL TOAST JSONB payloads, 3-tier deduplication, and 72-hour rollback checkpoints.
-- **Billing & Claims State Machines:** Built multi-payer split billing flows and TELUS Health HL7 v3 eClaims adjudication state machines backed by transactional SQL locking.
-- **Kubernetes & GitOps Automation:** Automated multi-node K3s clusters with Ansible, ArgoCD GitOps, Helm, Traefik ingress, Kyverno admission policies, NetworkPolicies, WireGuard mesh, Trivy CVE gates, and Prometheus/Grafana/Alertmanager observability.
+| Platform | Plain-English Outcome | Engineering Ownership & Proof |
+| :--- | :--- | :--- |
+| **[emmai.ca](https://emmai.ca)** *(Cansoft Technologies · Oct 2025 – Present)* | Kept daily clinic booking and multi-payer billing online with zero downtime and strict patient-record isolation | HIPAA/PIPEDA multi-tenant architecture (`*.emmai.ca`), PostgreSQL Row-Level Security (RLS), FusionAuth SSO, SHA-256 immutable SOAP sealing, HL7 v3 eClaims, streaming Jane App `TOAST` migrations (72h rollbacks), & K3s/ArgoCD GitOps ([Case Study](https://shafiktanbir.com/blog/zero-downtime-medical-data-migration-postgresql-toast-jsonb)) |
+| **[ridebustang.com](https://ridebustang.com)** *(Digital Gregg · Jan 2025 – Sep 2025)* | Cut real-time bus rider API latency by **45%** (reported P95) across Colorado's intercity transit network | Engineered Node.js REST & GTFS-Realtime / WebSocket vehicle telemetry endpoints; fixed N+1 queries via PostgreSQL composite indexing, Redis caching, & GitHub Actions Docker pipelines ([Case Study](https://shafiktanbir.com/blog/real-time-gps-transit-api-latency-redis-postgresql-ridebustang)) |
 
-### Backend Developer — Digital Gregg (Jan 2025 – Sep 2025 · New York, Remote)
-**Products:** [`ridebustang.com`](https://ridebustang.com) · [`keepthepartysafe.org`](https://keepthepartysafe.org)
-- **Real-Time Transit Telemetry:** Built Node.js REST APIs and GTFS-Realtime / WebSocket vehicle telemetry endpoints serving Colorado's statewide intercity bus network.
-- **P95 API Latency Optimization:** Resolved database bottlenecks with composite PostgreSQL indexes, N+1 query elimination, and Redis caching, achieving a reported **45% reduction in P95 API latency**.
-- **Delivery & API Security:** Standardized multi-stage Docker workflows, GitHub Actions CI/CD pipelines, and OAuth2/JWT role-based access control.
-
-### Full-Stack Developer — Tunnel (Jul 2024 – Dec 2024 · New York, Remote)
-- Built Node.js and Express backend services with structured REST validation across React client applications.
-- Optimized SQL and MongoDB queries and standardized local engineering environments with Docker Compose.
-- Investigated live production defects via structured logs and shipped validated API fixes.
-
-### Independent Backend Developer — Freelancer.com / Remote Contract (Jan 2023 – Jul 2024 · Remote)
-- Built, shipped, and transferred an autonomous micro-SaaS platform alongside custom Node.js and Go backend APIs deployed on AWS and Linux VPS Docker environments.
-- Implemented Go + Redis Lua atomic reservation flows, JWT/RBAC authentication, and Redis caching to prevent concurrency race conditions.
-
-### Assistant Technical Trainer — Pc Plus Computer Center (Feb 2022 – Jul 2023 · Dhaka/Noakhali, Bangladesh)
-- Designed and taught practical backend curricula covering Python, Django, REST API contracts, and relational SQL schema modeling.
-- Mentored junior developers through Linux VPS administration, Docker containerization, and foundational API deployment.
+Earlier production roles (2022–2024): **Full-Stack Developer @ Tunnel** (Node.js/Express REST contracts, SQL/MongoDB optimization, Docker Compose), **Independent Backend Developer @ Freelancer.com** (micro-SaaS build/transfer, Go + Redis Lua atomic reservations, JWT/RBAC on AWS & VPS), and **Assistant Technical Trainer @ Pc Plus Computer Center** (Python, Django, SQL & Linux VPS/Docker mentorship).
 
 ---
 
-## Upstream Open-Source Contributions (12 Peer-Reviewed Merged Code PRs)
+## Merged Upstream Open-Source Pull Requests (12 Code PRs · 6 US/EU Teams)
 
-Peer-reviewed production fixes merged by maintainers across global developer tools and SDKs:
+External engineering teams across **TypeScript, Python, and Rust** production SDKs and developer tools reviewed, tested, and merged these bug and security fixes upstream:
 
-| Project | PR | Engineering Fix |
-|:---|:---|:---|
-| **Upstash (`qstash-js`)** | [`#296`](https://github.com/upstash/qstash-js/pull/296) | Reject empty request URLs and missing body claims in JWT webhook signature verification |
-| **Upstash (`qstash-py`)** | [`#61`](https://github.com/upstash/qstash-py/pull/61) | Reject empty URLs and non-string body claims in Python receiver signature verification |
-| **Upstash (`vector-js`)** | [`#76`](https://github.com/upstash/vector-js/pull/76) | Prevent mutating caller `fetch` options objects when reading vector namespace headers |
-| **Upstash (`vector-py`)** | [`#53`](https://github.com/upstash/vector-py/pull/53) | Reject mixed vector and data queries cleanly regardless of batch ordering |
-| **Checkly (`checkly-cli`)** | [`#1574`](https://github.com/checkly/checkly-cli/pull/1574) | Fix CLI parser edge case where empty inline flags (`--config=`) consumed positional args |
-| **Checkly (`checkly-cli`)** | [`#1566`](https://github.com/checkly/checkly-cli/pull/1566) | Fix reporter accuracy to surface retry counts for unfinished checks on `--max-failures` |
-| **Restate (`sdk-typescript`)** | [`#814`](https://github.com/restatedev/sdk-typescript/pull/814) | Forward per-call headers cleanly inside `doWorkflowHandleCall` ingress calls |
-| **Restate (`sdk-typescript`)** | [`#810`](https://github.com/restatedev/sdk-typescript/pull/810) | Preserve `RestateError.code` across `RetryableError.from()` and `PauseError.from()` |
-| **OpenStatus (`openstatus`)** | [`#3003`](https://github.com/openstatusHQ/openstatus/pull/3003) | Order status page reports deterministically by latest update in `getLight` with Vitest tests |
-| **OpenStatus (`openstatus`)** | [`#2988`](https://github.com/openstatusHQ/openstatus/pull/2988) | Sort monitoring timing phases chronologically in `mapTimingPhases` with Vitest coverage |
-| **Resend (`resend-rust`)** | [`#148`](https://github.com/resend/resend-rust/pull/148) | Percent-encode event identifiers safely in Rust SDK request paths |
-| **Jitsu (`jitsu`)** | [`#1592`](https://github.com/jitsucom/jitsu/pull/1592) | Enable `prepareSource` mirror preflight in `retl-runner` to accept `objectMappings` |
+| Repository | Stack | PR | Scope Reviewed & Merged Upstream |
+| :--- | :--- | :--- | :--- |
+| `upstash/qstash-js` | TypeScript | [#296](https://github.com/upstash/qstash-js/pull/296) | Rejected empty request URLs and missing body claims during JWT webhook signature verification (merged by `@CahidArda`) |
+| `upstash/qstash-py` | Python | [#61](https://github.com/upstash/qstash-py/pull/61) | Rejected empty URLs and non-string body claims in QStash signature verification (merged by `@CahidArda`) |
+| `upstash/vector-js` | TypeScript | [#76](https://github.com/upstash/vector-js/pull/76) | Prevented mutating caller `fetch` options when reading vector namespace headers (merged by `@CahidArda`) |
+| `upstash/vector-py` | Python | [#53](https://github.com/upstash/vector-py/pull/53) | Rejected mixed vector and data queries regardless of batch order (merged by `@CahidArda`) |
+| `resend/resend-rust` | Rust | [#148](https://github.com/resend/resend-rust/pull/148) | Percent-encoded event identifiers safely in request paths (merged by `@AntoniosBarotsis`) |
+| `restatedev/sdk-typescript` | TypeScript | [#814](https://github.com/restatedev/sdk-typescript/pull/814) | Forwarded per-call headers in `doWorkflowHandleCall` across durable ingress calls (merged by `@slinkydeveloper`) |
+| `restatedev/sdk-typescript` | TypeScript | [#810](https://github.com/restatedev/sdk-typescript/pull/810) | Preserved `RestateError.code` across `RetryableError.from()` & `PauseError.from()` (approved by `@slinkydeveloper`) |
+| `checkly/checkly-cli` | TypeScript | [#1574](https://github.com/checkly/checkly-cli/pull/1574) | Prevented empty inline `-c=` / `--config=` CLI flag from consuming positional arguments (reviewed by `@sorccu`) |
+| `checkly/checkly-cli` | TypeScript | [#1566](https://github.com/checkly/checkly-cli/pull/1566) | Included retry counts for unfinished checks on `--max-failures` reporter exits (reviewed by `@sorccu`) |
+| `openstatusHQ/openstatus` | TypeScript | [#3003](https://github.com/openstatusHQ/openstatus/pull/3003) | Ordered status page incident reports by latest update in `getLight` + Vitest suite (reviewed by `@mxkaske`) |
+| `openstatusHQ/openstatus` | TypeScript | [#2988](https://github.com/openstatusHQ/openstatus/pull/2988) | Sorted synthetic timing phases chronologically in `mapTimingPhases` + Vitest coverage (reviewed by `@mxkaske`) |
+| `jitsucom/jitsu` | TypeScript | [#1592](https://github.com/jitsucom/jitsu/pull/1592) | Accepted `objectMappings` cleanly in `prepareSource` RETL mirror preflight (approved by `@absorbb`) |
 
----
-
-## Independent Engineering Benchmarks & Reference Labs (Non-Employer)
-
-Reproducible personal systems built to stress-test concurrency, locking, retry topologies, and cluster hardening:
-
-| Repository | Stack & Pattern | Measured Verification | Code |
-|:---|:---|:---|:---|
-| **`rust-ecommerce-backend`** | Rust, Axum 0.7, Tokio, SQLx pessimistic `FOR UPDATE` locking, multi-stage `cargo-chef` non-root Docker | **4,665 RPS @ 28.4ms P95** across 307k requests on 4-node Hetzner (`cargo test` passing) | [Repository](https://github.com/shafiktanbir/rust-ecommerce-backend) |
-| **`Sneaker-Drop-System`** | Go, Redis Lua (`EVALSHA`, 60s TTL), WebSockets, k6 | **0.00% oversell** under `go test -race` and 2,000-VU k6 stress tests | [Repository](https://github.com/shafiktanbir/Sneaker-Drop-System) |
-| **`K8s-Infra-Hardening`** | Kubernetes, Helm, Argo Rollouts canary delivery, Kyverno zero-trust policies, Go Pod Hygiene CLI | Go tests passing; `helm lint` and security CI checks green | [Repository](https://github.com/shafiktanbir/K8s-Infra-Hardening) |
-| **`rabbitmq-event-driven-architecture`** | Node.js, RabbitMQ progressive DLX backoff (`10s` -> `60s` -> poison DLQ), publisher confirms, LRU dedup | **26/26 automated tests passing** | [Repository](https://github.com/shafiktanbir/rabbitmq-event-driven-architecture) |
-| **`node-microservices-blueprint`** | TypeScript, Node.js, RabbitMQ Event-Carried State Transfer, Zod validation, isolated MongoDBs | **48/48 Jest tests passing** | [Repository](https://github.com/shafiktanbir/node-microservices-blueprint) |
+*(Plus active Cloud, Database & Go PRs in upstream review across `grafana/dskit#1181`, `ClickHouse/ch-go#1245`, `temporalio/sdk-go#2923`, `livekit/sip#1004`, `netbirdio/kubernetes-operator#540`, `aquasecurity/trivy#11719`, and `SigNoz/signoz#13255`.)*
 
 ---
 
-## Verified 2026 Certifications
+## Public Systems & Concurrency Repositories
 
-- **Ubuntu Linux Professional Certificate by Canonical** (2026)
-- **Docker Foundations Professional Certificate** (2026)
-- **DevOps Professional Certificate by PagerDuty and LinkedIn** (2026)
-
----
-
-## Featured Technical Case Studies
-
-- [**Zero-Downtime Medical Data Migration: Streaming PostgreSQL TOAST JSONB & 72h Rollbacks (`emmai.ca`)**](https://shafiktanbir.com/blog/zero-downtime-medical-data-migration-postgresql-toast-jsonb)
-- [**Real-Time GPS Transit API Latency: PostgreSQL Composite Indexing & Redis Caching (`ridebustang.com`)**](https://shafiktanbir.com/blog/real-time-gps-transit-api-latency-redis-postgresql-ridebustang)
-- [**Production Systems Dispatch (LinkedIn Newsletter)**](https://www.linkedin.com/newsletters/production-systems-dispatch-7521154793416040448/)
+| Repository | What It Solves (Plain English) | Technical Architecture & Live CI |
+| :--- | :--- | :--- |
+| **[`Sneaker-Drop-System`](https://github.com/shafiktanbir/Sneaker-Drop-System)** | Prevents two customers from buying the exact same item/slot during flash-sale spikes | Go gateway, atomic Redis Lua (`EVALSHA` 60s TTL), WebSockets · [![Go Engine CI](https://github.com/shafiktanbir/Sneaker-Drop-System/actions/workflows/ci.yml/badge.svg)](https://github.com/shafiktanbir/Sneaker-Drop-System/actions/workflows/ci.yml) |
+| **[`rust-ecommerce-backend`](https://github.com/shafiktanbir/rust-ecommerce-backend)** | Processes high-volume orders and stock updates safely without double-selling | Rust, Axum 0.7, Tokio, SQLx `FOR UPDATE`, `cargo-chef` (**4,665 RPS / 28.4ms P95** on Hetzner) · [![Rust CI](https://github.com/shafiktanbir/rust-ecommerce-backend/actions/workflows/ci.yml/badge.svg)](https://github.com/shafiktanbir/rust-ecommerce-backend/actions/workflows/ci.yml) |
+| **[`K8s-Infra-Hardening`](https://github.com/shafiktanbir/K8s-Infra-Hardening)** | Rolls out new releases gradually and blocks misconfigured workloads before downtime | Helm, Argo Rollouts canary, Kyverno non-root policies, Trivy, Go Pod CLI · [![K8s Hardening CI](https://github.com/shafiktanbir/K8s-Infra-Hardening/actions/workflows/ci-cd-k8s.yml/badge.svg)](https://github.com/shafiktanbir/K8s-Infra-Hardening/actions/workflows/ci-cd-k8s.yml) |
+| **[`rabbitmq-event-driven-architecture`](https://github.com/shafiktanbir/rabbitmq-event-driven-architecture)** | Guarantees background emails/webhooks retry reliably and never drop silently | Node.js/TypeScript, RabbitMQ DLX (`10s -> 60s -> DLQ`), confirms, LRU (`26/26` tests) · [![RabbitMQ CI](https://github.com/shafiktanbir/rabbitmq-event-driven-architecture/actions/workflows/ci.yml/badge.svg)](https://github.com/shafiktanbir/rabbitmq-event-driven-architecture/actions/workflows/ci.yml) |
+| **[`node-microservices-blueprint`](https://github.com/shafiktanbir/node-microservices-blueprint)** | Keeps independent user, task & notification services isolated during restarts | TypeScript, Node.js, RabbitMQ ECST, Zod, isolated MongoDBs (`48/48` tests) · [![Microservices CI](https://github.com/shafiktanbir/node-microservices-blueprint/actions/workflows/ci.yml/badge.svg)](https://github.com/shafiktanbir/node-microservices-blueprint/actions/workflows/ci.yml) |
 
 ---
 
-## Work With Me
+## Core Technical Stack & Certifications
 
-- **Full-Time Remote Teams:** Backend, Platform, and Cloud Infrastructure Engineering, including international employment via **Deel** or **Remote.com** EOR.
-- **Startup Founders & Direct B2B Contracts:** End-to-end backend engineering, multi-tenant isolation, billing integrations, database optimization, and production infrastructure ownership.
-- **Technical Consulting:** Backend architecture reviews, PostgreSQL & API performance audits, Kubernetes/GitOps hardening, and production reliability.
+- **Languages & Runtimes:** Node.js, TypeScript, Go (Golang), Python (FastAPI / Django), Rust (Axum / Tokio)
+- **Databases & Caching:** PostgreSQL (`Row-Level Security (RLS)`, `EXPLAIN (ANALYZE, BUFFERS)`, Composite/Partial B-Tree Indexes, `PgBouncer`, `TOAST`), Redis (`Cache-Aside`, Lua `EVALSHA`, Pub/Sub), MongoDB, RabbitMQ
+- **Security, Privacy & Compliance:** HIPAA & PIPEDA Controls, SOC 2 / GDPR-Ready Multi-Tenant Isolation, SHA-256 Immutable Audit Logs, HL7 v3 eClaims, FusionAuth SSO, OAuth2/JWT (`HttpOnly`), Dynamic RBAC, Kyverno, Kubernetes NetworkPolicies, Trivy, WireGuard
+- **Cloud, Containers & GitOps:** Docker, Kubernetes (`K3s` / `EKS`), Helm, ArgoCD GitOps, Argo Rollouts, Ansible, Ubuntu Server, AWS, GitHub Actions
+- **Verified 2026 Credentials:** Canonical Ubuntu Linux · Docker Foundations · PagerDuty DevOps ([Verify on shafiktanbir.com](https://shafiktanbir.com/)) · [Production Systems Dispatch (Newsletter)](https://www.linkedin.com/newsletters/production-systems-dispatch-7521154793416040448/)
 
-Target industries: **HealthTech, FinTech, SaaS, and regulated software.**
+---
 
-[**Portfolio**](https://shafiktanbir.com) | [**Resume (PDF)**](https://shafiktanbir.com/resume.pdf) | [**Book a 20-Minute Call**](https://shafiktanbir.com/book) | [**Read Technical Blog**](https://shafiktanbir.com/blog)
+## Work With Me — Remote Teams & Startup Founders
+
+- **Full-Time Remote Engineering Roles:** Backend, Software (`Node.js` / `Go`), Platform, DevOps & Infrastructure roles (including HealthTech, FinTech, and regulated SaaS) via Deel / Remote.com EOR or direct B2B.
+- **Non-Technical & Startup Founders (Direct B2B):** Building a SaaS product or fixing slow/failing production infrastructure without an in-house CTO? Reach out in plain English via [`shafiktanbir.com/book`](https://shafiktanbir.com/book) or `shafiktanbir@gmail.com`.
